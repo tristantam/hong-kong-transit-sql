@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp.db
+*.db-journal
+*.db-wal
+*.db-shm

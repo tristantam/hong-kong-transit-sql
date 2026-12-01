@@ -1,0 +1,1283 @@
+{
+  "02_quality": [
+    {
+      "check_name": "source_rows",
+      "result": 2750
+    },
+    {
+      "check_name": "months",
+      "result": 164
+    },
+    {
+      "check_name": "earliest_month",
+      "result": "201301"
+    },
+    {
+      "check_name": "latest_month",
+      "result": "202608"
+    },
+    {
+      "check_name": "duplicate_keys",
+      "result": 0
+    },
+    {
+      "check_name": "rows_lost_in_joins",
+      "result": 0
+    },
+    {
+      "check_name": "negative_or_missing_values",
+      "result": 0
+    },
+    {
+      "check_name": "missing_calendar_months",
+      "result": 0
+    },
+    {
+      "check_name": "months_without_seven_modes",
+      "result": 0
+    },
+    {
+      "check_name": "provisional_rows",
+      "result": 27
+    }
+  ],
+  "03_latest_mix": [
+    {
+      "month_key": "202608",
+      "mode_name": "Railways",
+      "daily_journeys": 5376185.0,
+      "journey_share_pct": 46.12,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "Franchised buses",
+      "daily_journeys": 3680614.0,
+      "journey_share_pct": 31.58,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "Public light buses",
+      "daily_journeys": 1459258.0,
+      "journey_share_pct": 12.52,
+      "provisional_source_rows": 2
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "Taxis",
+      "daily_journeys": 681908.0,
+      "journey_share_pct": 5.85,
+      "provisional_source_rows": 1
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "Residents services",
+      "daily_journeys": 186757.0,
+      "journey_share_pct": 1.6,
+      "provisional_source_rows": 1
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "MTR buses (Northwest New Territories)",
+      "daily_journeys": 155155.0,
+      "journey_share_pct": 1.33,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_key": "202608",
+      "mode_name": "Ferries",
+      "daily_journeys": 115997.0,
+      "journey_share_pct": 1.0,
+      "provisional_source_rows": 0
+    }
+  ],
+  "04_demand_shift": [
+    {
+      "mode_name": "Railways",
+      "daily_2018": 5626296.0,
+      "daily_2025": 5343352.0,
+      "change_pct": -5.03,
+      "share_2018_pct": 43.72,
+      "share_2025_pct": 45.6,
+      "share_change_pp": 1.87
+    },
+    {
+      "mode_name": "Franchised buses",
+      "daily_2018": 4054296.0,
+      "daily_2025": 3751227.0,
+      "change_pct": -7.48,
+      "share_2018_pct": 31.51,
+      "share_2025_pct": 32.01,
+      "share_change_pp": 0.5
+    },
+    {
+      "mode_name": "MTR buses (Northwest New Territories)",
+      "daily_2018": 139794.0,
+      "daily_2025": 160713.0,
+      "change_pct": 14.96,
+      "share_2018_pct": 1.09,
+      "share_2025_pct": 1.37,
+      "share_change_pp": 0.29
+    },
+    {
+      "mode_name": "Ferries",
+      "daily_2018": 127307.0,
+      "daily_2025": 106638.0,
+      "change_pct": -16.24,
+      "share_2018_pct": 0.99,
+      "share_2025_pct": 0.91,
+      "share_change_pp": -0.08
+    },
+    {
+      "mode_name": "Residents services",
+      "daily_2018": 225441.0,
+      "daily_2025": 183244.0,
+      "change_pct": -18.72,
+      "share_2018_pct": 1.75,
+      "share_2025_pct": 1.56,
+      "share_change_pp": -0.19
+    },
+    {
+      "mode_name": "Taxis",
+      "daily_2018": 889047.0,
+      "daily_2025": 676105.0,
+      "change_pct": -23.95,
+      "share_2018_pct": 6.91,
+      "share_2025_pct": 5.77,
+      "share_change_pp": -1.14
+    },
+    {
+      "mode_name": "Public light buses",
+      "daily_2018": 1806056.0,
+      "daily_2025": 1497384.0,
+      "change_pct": -17.09,
+      "share_2018_pct": 14.03,
+      "share_2025_pct": 12.78,
+      "share_change_pp": -1.26
+    }
+  ],
+  "05_seasonality": [
+    {
+      "month_number": 1,
+      "years_observed": 3,
+      "average_index": 98.35,
+      "minimum_index": 92.32,
+      "maximum_index": 102.12
+    },
+    {
+      "month_number": 2,
+      "years_observed": 3,
+      "average_index": 100.62,
+      "minimum_index": 98.78,
+      "maximum_index": 102.22
+    },
+    {
+      "month_number": 3,
+      "years_observed": 3,
+      "average_index": 101.21,
+      "minimum_index": 98.95,
+      "maximum_index": 103.07
+    },
+    {
+      "month_number": 4,
+      "years_observed": 3,
+      "average_index": 96.98,
+      "minimum_index": 96.7,
+      "maximum_index": 97.36
+    },
+    {
+      "month_number": 5,
+      "years_observed": 3,
+      "average_index": 99.04,
+      "minimum_index": 98.43,
+      "maximum_index": 99.57
+    },
+    {
+      "month_number": 6,
+      "years_observed": 3,
+      "average_index": 99.24,
+      "minimum_index": 97.81,
+      "maximum_index": 100.48
+    },
+    {
+      "month_number": 7,
+      "years_observed": 3,
+      "average_index": 98.35,
+      "minimum_index": 97.23,
+      "maximum_index": 98.99
+    },
+    {
+      "month_number": 8,
+      "years_observed": 3,
+      "average_index": 99.64,
+      "minimum_index": 97.41,
+      "maximum_index": 101.93
+    },
+    {
+      "month_number": 9,
+      "years_observed": 3,
+      "average_index": 97.67,
+      "minimum_index": 96.32,
+      "maximum_index": 99.95
+    },
+    {
+      "month_number": 10,
+      "years_observed": 3,
+      "average_index": 102.34,
+      "minimum_index": 100.36,
+      "maximum_index": 103.49
+    },
+    {
+      "month_number": 11,
+      "years_observed": 3,
+      "average_index": 104.63,
+      "minimum_index": 103.0,
+      "maximum_index": 106.28
+    },
+    {
+      "month_number": 12,
+      "years_observed": 3,
+      "average_index": 101.95,
+      "minimum_index": 101.57,
+      "maximum_index": 102.24
+    }
+  ],
+  "06_matched_ytd": [
+    {
+      "mode_name": "Taxis",
+      "daily_2025_ytd": 670968.0,
+      "daily_2026_ytd": 682359.0,
+      "change_pct": 1.7,
+      "provisional_rows": 3
+    },
+    {
+      "mode_name": "MTR buses (Northwest New Territories)",
+      "daily_2025_ytd": 158860.0,
+      "daily_2026_ytd": 160440.0,
+      "change_pct": 0.99,
+      "provisional_rows": 0
+    },
+    {
+      "mode_name": "Railways",
+      "daily_2025_ytd": 5291069.0,
+      "daily_2026_ytd": 5342246.0,
+      "change_pct": 0.97,
+      "provisional_rows": 0
+    },
+    {
+      "mode_name": "Residents services",
+      "daily_2025_ytd": 182578.0,
+      "daily_2026_ytd": 184132.0,
+      "change_pct": 0.85,
+      "provisional_rows": 8
+    },
+    {
+      "mode_name": "Franchised buses",
+      "daily_2025_ytd": 3725267.0,
+      "daily_2026_ytd": 3738469.0,
+      "change_pct": 0.35,
+      "provisional_rows": 0
+    },
+    {
+      "mode_name": "Ferries",
+      "daily_2025_ytd": 107545.0,
+      "daily_2026_ytd": 107345.0,
+      "change_pct": -0.19,
+      "provisional_rows": 0
+    },
+    {
+      "mode_name": "Public light buses",
+      "daily_2025_ytd": 1484895.0,
+      "daily_2026_ytd": 1481291.0,
+      "change_pct": -0.24,
+      "provisional_rows": 16
+    }
+  ],
+  "07_monthly_trend": [
+    {
+      "month_start": "2013-01-01",
+      "daily_journeys": 12366677.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-02-01",
+      "daily_journeys": 12144228.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-03-01",
+      "daily_journeys": 12201515.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-04-01",
+      "daily_journeys": 12022281.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-05-01",
+      "daily_journeys": 12125508.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-06-01",
+      "daily_journeys": 12173432.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-07-01",
+      "daily_journeys": 12415549.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-08-01",
+      "daily_journeys": 12325515.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-09-01",
+      "daily_journeys": 12459466.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-10-01",
+      "daily_journeys": 12646700.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-11-01",
+      "daily_journeys": 12799421.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2013-12-01",
+      "daily_journeys": 12504397.0,
+      "yoy_pct": null,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-01-01",
+      "daily_journeys": 12639151.0,
+      "yoy_pct": 2.2,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-02-01",
+      "daily_journeys": 12177702.0,
+      "yoy_pct": 0.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-03-01",
+      "daily_journeys": 12458814.0,
+      "yoy_pct": 2.11,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-04-01",
+      "daily_journeys": 12182779.0,
+      "yoy_pct": 1.34,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-05-01",
+      "daily_journeys": 12239150.0,
+      "yoy_pct": 0.94,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-06-01",
+      "daily_journeys": 12357778.0,
+      "yoy_pct": 1.51,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-07-01",
+      "daily_journeys": 12583826.0,
+      "yoy_pct": 1.36,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-08-01",
+      "daily_journeys": 12693539.0,
+      "yoy_pct": 2.99,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-09-01",
+      "daily_journeys": 12729712.0,
+      "yoy_pct": 2.17,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-10-01",
+      "daily_journeys": 12640438.0,
+      "yoy_pct": -0.05,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-11-01",
+      "daily_journeys": 12835531.0,
+      "yoy_pct": 0.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2014-12-01",
+      "daily_journeys": 12657316.0,
+      "yoy_pct": 1.22,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-01-01",
+      "daily_journeys": 12617468.0,
+      "yoy_pct": -0.17,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-02-01",
+      "daily_journeys": 12515078.0,
+      "yoy_pct": 2.77,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-03-01",
+      "daily_journeys": 12616131.0,
+      "yoy_pct": 1.26,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-04-01",
+      "daily_journeys": 12255898.0,
+      "yoy_pct": 0.6,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-05-01",
+      "daily_journeys": 12240475.0,
+      "yoy_pct": 0.01,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-06-01",
+      "daily_journeys": 12568695.0,
+      "yoy_pct": 1.71,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-07-01",
+      "daily_journeys": 12452485.0,
+      "yoy_pct": -1.04,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-08-01",
+      "daily_journeys": 12590881.0,
+      "yoy_pct": -0.81,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-09-01",
+      "daily_journeys": 12815804.0,
+      "yoy_pct": 0.68,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-10-01",
+      "daily_journeys": 12724104.0,
+      "yoy_pct": 0.66,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-11-01",
+      "daily_journeys": 12974314.0,
+      "yoy_pct": 1.08,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2015-12-01",
+      "daily_journeys": 12833958.0,
+      "yoy_pct": 1.4,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-01-01",
+      "daily_journeys": 12480697.0,
+      "yoy_pct": -1.08,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-02-01",
+      "daily_journeys": 12252173.0,
+      "yoy_pct": -2.1,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-03-01",
+      "daily_journeys": 12289625.0,
+      "yoy_pct": -2.59,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-04-01",
+      "daily_journeys": 12498422.0,
+      "yoy_pct": 1.98,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-05-01",
+      "daily_journeys": 12463166.0,
+      "yoy_pct": 1.82,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-06-01",
+      "daily_journeys": 12525253.0,
+      "yoy_pct": -0.35,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-07-01",
+      "daily_journeys": 12559253.0,
+      "yoy_pct": 0.86,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-08-01",
+      "daily_journeys": 12480716.0,
+      "yoy_pct": -0.87,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-09-01",
+      "daily_journeys": 12947660.0,
+      "yoy_pct": 1.03,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-10-01",
+      "daily_journeys": 12532841.0,
+      "yoy_pct": -1.5,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-11-01",
+      "daily_journeys": 13104355.0,
+      "yoy_pct": 1.0,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2016-12-01",
+      "daily_journeys": 12964760.0,
+      "yoy_pct": 1.02,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-01-01",
+      "daily_journeys": 12674987.0,
+      "yoy_pct": 1.56,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-02-01",
+      "daily_journeys": 12686802.0,
+      "yoy_pct": 3.55,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-03-01",
+      "daily_journeys": 12815632.0,
+      "yoy_pct": 4.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-04-01",
+      "daily_journeys": 12327630.0,
+      "yoy_pct": -1.37,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-05-01",
+      "daily_journeys": 12447979.0,
+      "yoy_pct": -0.12,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-06-01",
+      "daily_journeys": 12536114.0,
+      "yoy_pct": 0.09,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-07-01",
+      "daily_journeys": 12490128.0,
+      "yoy_pct": -0.55,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-08-01",
+      "daily_journeys": 12258580.0,
+      "yoy_pct": -1.78,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-09-01",
+      "daily_journeys": 13078523.0,
+      "yoy_pct": 1.01,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-10-01",
+      "daily_journeys": 12772685.0,
+      "yoy_pct": 1.91,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-11-01",
+      "daily_journeys": 13231503.0,
+      "yoy_pct": 0.97,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2017-12-01",
+      "daily_journeys": 12981607.0,
+      "yoy_pct": 0.13,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-01-01",
+      "daily_journeys": 12811947.0,
+      "yoy_pct": 1.08,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-02-01",
+      "daily_journeys": 12527092.0,
+      "yoy_pct": -1.26,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-03-01",
+      "daily_journeys": 12930405.0,
+      "yoy_pct": 0.9,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-04-01",
+      "daily_journeys": 12639174.0,
+      "yoy_pct": 2.53,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-05-01",
+      "daily_journeys": 12788028.0,
+      "yoy_pct": 2.73,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-06-01",
+      "daily_journeys": 12688106.0,
+      "yoy_pct": 1.21,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-07-01",
+      "daily_journeys": 12706540.0,
+      "yoy_pct": 1.73,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-08-01",
+      "daily_journeys": 12799569.0,
+      "yoy_pct": 4.41,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-09-01",
+      "daily_journeys": 12574171.0,
+      "yoy_pct": -3.86,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-10-01",
+      "daily_journeys": 13256948.0,
+      "yoy_pct": 3.79,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-11-01",
+      "daily_journeys": 13515438.0,
+      "yoy_pct": 2.15,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2018-12-01",
+      "daily_journeys": 13146603.0,
+      "yoy_pct": 1.27,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-01-01",
+      "daily_journeys": 13374432.0,
+      "yoy_pct": 4.39,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-02-01",
+      "daily_journeys": 12749539.0,
+      "yoy_pct": 1.78,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-03-01",
+      "daily_journeys": 13162017.0,
+      "yoy_pct": 1.79,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-04-01",
+      "daily_journeys": 12668452.0,
+      "yoy_pct": 0.23,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-05-01",
+      "daily_journeys": 13002008.0,
+      "yoy_pct": 1.67,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-06-01",
+      "daily_journeys": 12862921.0,
+      "yoy_pct": 1.38,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-07-01",
+      "daily_journeys": 12612924.0,
+      "yoy_pct": -0.74,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-08-01",
+      "daily_journeys": 12077854.0,
+      "yoy_pct": -5.64,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-09-01",
+      "daily_journeys": 12568527.0,
+      "yoy_pct": -0.04,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-10-01",
+      "daily_journeys": 11467570.0,
+      "yoy_pct": -13.5,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-11-01",
+      "daily_journeys": 10933783.0,
+      "yoy_pct": -19.1,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2019-12-01",
+      "daily_journeys": 11801641.0,
+      "yoy_pct": -10.23,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-01-01",
+      "daily_journeys": 11218461.0,
+      "yoy_pct": -16.12,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-02-01",
+      "daily_journeys": 7312001.0,
+      "yoy_pct": -42.65,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-03-01",
+      "daily_journeys": 7794994.0,
+      "yoy_pct": -40.78,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-04-01",
+      "daily_journeys": 7279167.0,
+      "yoy_pct": -42.54,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-05-01",
+      "daily_journeys": 8914900.0,
+      "yoy_pct": -31.43,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-06-01",
+      "daily_journeys": 10323545.0,
+      "yoy_pct": -19.74,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-07-01",
+      "daily_journeys": 8413631.0,
+      "yoy_pct": -33.29,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-08-01",
+      "daily_journeys": 7307466.0,
+      "yoy_pct": -39.5,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-09-01",
+      "daily_journeys": 9361137.0,
+      "yoy_pct": -25.52,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-10-01",
+      "daily_journeys": 10170649.0,
+      "yoy_pct": -11.31,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-11-01",
+      "daily_journeys": 10522489.0,
+      "yoy_pct": -3.76,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2020-12-01",
+      "daily_journeys": 8469946.0,
+      "yoy_pct": -28.23,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-01-01",
+      "daily_journeys": 8456798.0,
+      "yoy_pct": -24.62,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-02-01",
+      "daily_journeys": 9140777.0,
+      "yoy_pct": 25.01,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-03-01",
+      "daily_journeys": 10129056.0,
+      "yoy_pct": 29.94,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-04-01",
+      "daily_journeys": 10314898.0,
+      "yoy_pct": 41.7,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-05-01",
+      "daily_journeys": 10600278.0,
+      "yoy_pct": 18.91,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-06-01",
+      "daily_journeys": 10807985.0,
+      "yoy_pct": 4.69,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-07-01",
+      "daily_journeys": 10858976.0,
+      "yoy_pct": 29.06,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-08-01",
+      "daily_journeys": 10981928.0,
+      "yoy_pct": 50.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-09-01",
+      "daily_journeys": 11546551.0,
+      "yoy_pct": 23.35,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-10-01",
+      "daily_journeys": 10616571.0,
+      "yoy_pct": 4.38,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-11-01",
+      "daily_journeys": 11650081.0,
+      "yoy_pct": 10.72,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2021-12-01",
+      "daily_journeys": 11453556.0,
+      "yoy_pct": 35.23,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-01-01",
+      "daily_journeys": 9615292.0,
+      "yoy_pct": 13.7,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-02-01",
+      "daily_journeys": 6369612.0,
+      "yoy_pct": -30.32,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-03-01",
+      "daily_journeys": 5845540.0,
+      "yoy_pct": -42.29,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-04-01",
+      "daily_journeys": 8306771.0,
+      "yoy_pct": -19.47,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-05-01",
+      "daily_journeys": 10156745.0,
+      "yoy_pct": -4.18,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-06-01",
+      "daily_journeys": 10652470.0,
+      "yoy_pct": -1.44,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-07-01",
+      "daily_journeys": 10349267.0,
+      "yoy_pct": -4.69,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-08-01",
+      "daily_journeys": 10556483.0,
+      "yoy_pct": -3.87,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-09-01",
+      "daily_journeys": 11052823.0,
+      "yoy_pct": -4.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-10-01",
+      "daily_journeys": 11119297.0,
+      "yoy_pct": 4.74,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-11-01",
+      "daily_journeys": 10991787.0,
+      "yoy_pct": -5.65,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2022-12-01",
+      "daily_journeys": 10770786.0,
+      "yoy_pct": -5.96,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-01-01",
+      "daily_journeys": 10597860.0,
+      "yoy_pct": 10.22,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-02-01",
+      "daily_journeys": 11734176.0,
+      "yoy_pct": 84.22,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-03-01",
+      "daily_journeys": 11831445.0,
+      "yoy_pct": 102.4,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-04-01",
+      "daily_journeys": 11120850.0,
+      "yoy_pct": 33.88,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-05-01",
+      "daily_journeys": 11379324.0,
+      "yoy_pct": 12.04,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-06-01",
+      "daily_journeys": 11533999.0,
+      "yoy_pct": 8.28,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-07-01",
+      "daily_journeys": 11363473.0,
+      "yoy_pct": 9.8,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-08-01",
+      "daily_journeys": 11701499.0,
+      "yoy_pct": 10.85,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-09-01",
+      "daily_journeys": 11056978.0,
+      "yoy_pct": 0.04,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-10-01",
+      "daily_journeys": 11520975.0,
+      "yoy_pct": 3.61,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-11-01",
+      "daily_journeys": 12200215.0,
+      "yoy_pct": 10.99,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2023-12-01",
+      "daily_journeys": 11736617.0,
+      "yoy_pct": 8.97,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-01-01",
+      "daily_journeys": 11945010.0,
+      "yoy_pct": 12.71,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-02-01",
+      "daily_journeys": 11555084.0,
+      "yoy_pct": -1.53,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-03-01",
+      "daily_journeys": 11574717.0,
+      "yoy_pct": -2.17,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-04-01",
+      "daily_journeys": 11388447.0,
+      "yoy_pct": 2.41,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-05-01",
+      "daily_journeys": 11513600.0,
+      "yoy_pct": 1.18,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-06-01",
+      "daily_journeys": 11441675.0,
+      "yoy_pct": -0.8,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-07-01",
+      "daily_journeys": 11561541.0,
+      "yoy_pct": 1.74,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-08-01",
+      "daily_journeys": 11647835.0,
+      "yoy_pct": -0.46,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-09-01",
+      "daily_journeys": 11691311.0,
+      "yoy_pct": 5.74,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-10-01",
+      "daily_journeys": 12105547.0,
+      "yoy_pct": 5.07,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-11-01",
+      "daily_journeys": 12048920.0,
+      "yoy_pct": -1.24,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2024-12-01",
+      "daily_journeys": 11880813.0,
+      "yoy_pct": 1.23,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-01-01",
+      "daily_journeys": 11789200.0,
+      "yoy_pct": -1.3,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-02-01",
+      "daily_journeys": 11820102.0,
+      "yoy_pct": 2.29,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-03-01",
+      "daily_journeys": 11908321.0,
+      "yoy_pct": 2.88,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-04-01",
+      "daily_journeys": 11332522.0,
+      "yoy_pct": -0.49,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-05-01",
+      "daily_journeys": 11668324.0,
+      "yoy_pct": 1.34,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-06-01",
+      "daily_journeys": 11652284.0,
+      "yoy_pct": 1.84,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-07-01",
+      "daily_journeys": 11394379.0,
+      "yoy_pct": -1.45,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-08-01",
+      "daily_journeys": 11415274.0,
+      "yoy_pct": -2.0,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-09-01",
+      "daily_journeys": 11338312.0,
+      "yoy_pct": -3.02,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-10-01",
+      "daily_journeys": 12089565.0,
+      "yoy_pct": -0.13,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-11-01",
+      "daily_journeys": 12259264.0,
+      "yoy_pct": 1.75,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2025-12-01",
+      "daily_journeys": 11956786.0,
+      "yoy_pct": 0.64,
+      "provisional_source_rows": 0
+    },
+    {
+      "month_start": "2026-01-01",
+      "daily_journeys": 12148571.0,
+      "yoy_pct": 3.05,
+      "provisional_source_rows": 3
+    },
+    {
+      "month_start": "2026-02-01",
+      "daily_journeys": 11847857.0,
+      "yoy_pct": 0.23,
+      "provisional_source_rows": 3
+    },
+    {
+      "month_start": "2026-03-01",
+      "daily_journeys": 12131156.0,
+      "yoy_pct": 1.87,
+      "provisional_source_rows": 3
+    },
+    {
+      "month_start": "2026-04-01",
+      "daily_journeys": 11422545.0,
+      "yoy_pct": 0.79,
+      "provisional_source_rows": 3
+    },
+    {
+      "month_start": "2026-05-01",
+      "daily_journeys": 11590232.0,
+      "yoy_pct": -0.67,
+      "provisional_source_rows": 3
+    },
+    {
+      "month_start": "2026-06-01",
+      "daily_journeys": 11524693.0,
+      "yoy_pct": -1.09,
+      "provisional_source_rows": 4
+    },
+    {
+      "month_start": "2026-07-01",
+      "daily_journeys": 11249627.0,
+      "yoy_pct": -1.27,
+      "provisional_source_rows": 4
+    },
+    {
+      "month_start": "2026-08-01",
+      "daily_journeys": 11655875.0,
+      "yoy_pct": 2.11,
+      "provisional_source_rows": 4
+    }
+  ]
+}

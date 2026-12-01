@@ -1,0 +1,81 @@
+HONG KONG TRANSIT: UNDERSTAND YOUR PROJECT
+
+Start here
+Open report.html. Then open this project's hong_kong_transit.db in DB Browser.
+Run sql/03_latest_mix.sql and compare the output with the report.
+
+1. What business question are you answering?
+How is recorded public transport demand distributed across modes, how has it
+changed, and what should a planning team investigate next?
+
+2. What does a row mean?
+One month, mode, operator and rail-service type. It is not an individual trip.
+The source measurement is average daily passenger journeys, in thousands.
+
+3. Where does SQL do the work?
+01_setup creates the raw table, two lookup tables and views. The calendar
+provides days per month. The mode table provides readable names. JOIN matches
+their keys to the source records. GROUP BY combines operators within each mode.
+03 ranks the latest month. 04 compares complete years. 05 normalizes monthly
+demand. 06 compares matching year-to-date periods. 07 finds the same month last
+year with a calendar self-join.
+
+4. What is a CTE?
+A named intermediate query introduced with WITH. In 04, annual calculates
+weighted yearly averages, then shares adds each mode's share. The final query
+joins 2018 and 2025 so their changes can be calculated side by side.
+
+5. What does the window function do?
+SUM(daily_journeys) OVER () adds the latest month's mode values without
+collapsing the seven result rows. Each row divides its volume by that total.
+PARTITION BY year does the same calculation separately inside each year.
+
+6. Why weight by days?
+February and March have different lengths. A plain mean gives them equal
+weight. Multiplying each monthly daily average by days, adding, and dividing
+by total days estimates the average across all days in the chosen period.
+
+7. What is your strongest finding?
+Railway daily journeys fell 5.03% from 2018 to 2025, but their share increased
+1.87 percentage points. The rest of the measured transport market contracted
+more overall. Share and absolute volume answer different questions.
+
+8. Percentage versus percentage points?
+A share going from 40% to 45% rises 5 percentage points. The relative increase
+is (45/40 - 1)*100 = 12.5%. This project reports share changes in points.
+
+9. How did you check it?
+Validated numeric inputs and dates; checked duplicate keys, calendar coverage,
+mode coverage, join row counts, flags, and SQLite integrity. Independently
+recomputed latest totals and complete-year averages from the raw CSV using
+decimal arithmetic. This is not a reconciliation to a second official source.
+
+10. Why not compare raw operator growth?
+Citybus/NWFB consolidation changes what those codes cover in 2023. Mode-level
+analysis avoids treating that reporting change as pure organic growth.
+
+11. What can't you conclude?
+The data cannot show individual switching, causes of demand change, delays,
+overcrowding, revenue, or route-level service needs. Some values are estimates
+or provisional. Recurring monthly patterns over three years do not establish
+a dependable seasonal forecast.
+
+12. How was AI used?
+AI helped implement the import, queries, checks, charts and write-up. Be honest
+about that. Before using the project in an interview, practice changing the
+latest-month filter, explaining a weighted average, and tracing a displayed
+number back to its source rows.
+
+Three useful practice changes
+- In 03, change the latest-month filter to month_key='202508'.
+- In 04, inspect annual by running SELECT * FROM annual in the CTE chain.
+- In 05, explain why an index of 105 means 5% above that year's daily average.
+
+60-second explanation to adapt AFTER you understand the queries
+I analyzed Hong Kong's official monthly transport data using SQLite. I kept
+the source snapshot, joined a calendar and transport-mode lookup, and checked
+the records before calculating demand and shares. I used day-weighted averages
+to compare full years and matched months for the partial current year. One
+finding was that railways gained journey share despite lower absolute volume
+than in 2018. I recommended investigating public light bus demand with route-
+level supply and passenger data. The analysis is descriptive and AI assisted.

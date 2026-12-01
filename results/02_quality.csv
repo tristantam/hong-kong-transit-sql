@@ -1,0 +1,11 @@
+check_name,result
+source_rows,2750
+months,164
+earliest_month,201301
+latest_month,202608
+duplicate_keys,0
+rows_lost_in_joins,0
+negative_or_missing_values,0
+missing_calendar_months,0
+months_without_seven_modes,0
+provisional_rows,27

@@ -1,0 +1,19 @@
+{
+  "source_url": "https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table21s_eng.csv",
+  "data_dictionary": "https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/mttd_dataspec_eng.pdf",
+  "snapshot_date": "2026-11-26",
+  "source_sha256": "880c71620e13e71a24d536e33a93fc81226704cd546af89e32c9bc5c97dc14ce",
+  "checks": {
+    "source_rows": 2750,
+    "months": 164,
+    "earliest_month": "201301",
+    "latest_month": "202608",
+    "duplicate_keys": 0,
+    "rows_lost_in_joins": 0,
+    "negative_or_missing_values": 0,
+    "missing_calendar_months": 0,
+    "months_without_seven_modes": 0,
+    "provisional_rows": 27
+  },
+  "independent_checks": "Latest mode totals and 2018/2025 day-weighted averages agree with raw-CSV Decimal calculations within rounding tolerance."
+}
