@@ -5,7 +5,7 @@ A SQL case study for a transport planning team: how has recorded journey demand 
 ## Open the project
 
 1. Open `report.html` in a browser for the findings and charts.
-2. In DB Browser for SQLite, open **this folder's** `hong_kong_transit.db`.
+2. Extract `hong_kong_transit.db.zip`, then open `hong_kong_transit.db` in DB Browser for SQLite. Alternatively, run `python3 run_project.py` to build the database.
 3. Open Execute SQL and paste any query from `sql/02_quality.sql` onward. Run it to reproduce the corresponding `results/` CSV.
 
 This project database contains the source data, calendar, mode lookup, and saved analysis views also created in DB Browser. Run the SELECT queries on this database; the setup script is for rebuilding an empty database.
